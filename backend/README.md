@@ -25,8 +25,8 @@ A Flask-based backend system for an AI-powered teacher platform that interacts d
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/mentaura.git
-cd mentaura/backend
+git clone https://github.com/Hemalatha00017/MentAura.git
+cd MentAura/backend
 ```
 
 2. Create a virtual environment:
@@ -59,7 +59,7 @@ ELEVENLABS_API_KEY=your_elevenlabs_api_key (optional)
 
 1. Start the development server:
 ```bash
-python app.py
+python run.py
 ```
 
 2. Access the API at `http://127.0.0.1:5000/`
@@ -135,7 +135,3 @@ backend/
 - Modify the AI models in `services/ai_service.py`
 - Customize voice settings in `services/speech_service.py`
 - Add new educational games in `routes/game_routes.py`
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details. 
