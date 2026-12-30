@@ -62,3 +62,6 @@ venv/
 .idea/
 .vscode/
 mentaura-75fa0-firebase-adminsdk-fbsvc-e0c852c9ad.json 
+
+# Saved user data
+user_data/

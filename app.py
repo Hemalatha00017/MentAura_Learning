@@ -10,7 +10,6 @@ import os
 import numpy as np
 import cv2
 import pytesseract
-from llama_index.core import VectorStoreIndex, SimpleDirectoryReader, ServiceContext
 from config import AIConfig
 import time
 
