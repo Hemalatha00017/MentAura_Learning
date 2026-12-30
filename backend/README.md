@@ -25,8 +25,8 @@ A Flask-based backend system for an AI-powered teacher platform that interacts d
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/Hemalatha00017/MentAura.git
-cd MentAura/backend
+git clone https://github.com/Hemalatha00017/MentAura_Learning.git
+cd MentAura_Learning/backend
 ```
 
 2. Create a virtual environment:

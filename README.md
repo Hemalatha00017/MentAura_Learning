@@ -54,7 +54,7 @@ The project consists of two main components:
 ## 📁 Project Structure
 
 ```
-MentAura/
+MentAura_Learning/
 ├── index.html                 # Landing page, login and sign-up
 ├── dashboard.html             # Main application
 ├── privacy.html, terms.html   # Legal pages
